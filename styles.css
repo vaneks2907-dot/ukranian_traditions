@@ -1,0 +1,239 @@
+body {
+    background-image: url(Images/background.png);
+    background-attachment: fixed;
+    background-size: cover;
+}
+html, body {
+    height: 100%;
+}
+img {
+    max-width: 100%;
+}
+.wraper {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0px auto;
+    border: 3px groove rgb(155, 155, 155);
+}
+.wrapper header {
+    font-family: "Lobster", sans-serif;
+    font-size: 35px;
+    padding: 16px 32px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+    height: 130px;
+}
+.wrapper .navigate {
+    display: flex;
+}
+.navigate .logo {
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+}
+.navigate ul {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+}
+.navigate ul a {
+    font-size: 36px;
+    text-decoration: none;
+    font-family: "Montserrat Alternates", sans-serif;
+    color: rgb(66, 66, 66);
+    font-weight: 900;
+}
+.navigate ul a:hover {
+    font-size: 36px;
+    text-decoration: none;
+    font-family: "Montserrat Alternates", sans-serif;
+    color: rgb(155, 155, 155);
+    font-weight: 900;
+}
+.first_post {
+    display: flex;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.first_post-img {
+    width: 360px;
+    height: 360px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.first_post-content {
+    margin-left: 15px;
+}
+.first_post-content h3 {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(63, 63, 63);
+    margin-left: 20px;
+    font-family: "Roboto Slab", serif;
+    font-weight: 900;
+}
+.first_post-content p {
+    text-align: justify;
+    font-size: 30px;
+    color: rgb(155, 155, 155);
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 900;
+}
+.second_post-img {
+    width: 360px;
+    height: 360px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.second_post-content h3 {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(63, 63, 63);
+    margin-left: 20px;
+    font-family: "Roboto Slab", serif;
+    font-weight: 900;
+}
+.second_post-content p {
+    margin-left: 10px;
+    text-align: justify;
+    font-size: 30px;
+    color: rgb(155, 155, 155);
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 900;
+}
+.second_post {
+    display: flex;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.third_post {
+    display: flex;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.third_post-img {
+    width: 360px;
+    height: 360px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.third_post-content h3 {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(63, 63, 63);
+    margin-left: 20px;
+    font-family: "Roboto Slab", serif;
+    font-weight: 900;
+}
+.third_post-content p {
+    margin-left: 10px;
+    text-align: justify;
+    font-size: 30px;
+    color: rgb(155, 155, 155);
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 900;
+}
+.fourth_post-img {
+    width: 373px;
+    height: 373px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.fourth_post {
+    display: flex;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.fourth_post-content p {
+    margin-left: 10px;
+    text-align: justify;
+    font-size: 30px;
+    color: rgb(155, 155, 155);
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 900;
+}
+.fourth_post-content h3 {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(63, 63, 63);
+    margin-left: 20px;
+    font-family: "Roboto Slab", serif;
+    font-weight: 900;
+}
+.fivth_post-img {
+    width: 360px;
+    height: 360px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.fivth_post {
+    display: flex;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.fivth_post-content p {
+    margin-left: 10px;
+    text-align: justify;
+    font-size: 30px;
+    color: rgb(155, 155, 155);
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 900;
+}
+.fivth_post-content h3 {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(63, 63, 63);
+    margin-left: 20px;
+    font-family: "Roboto Slab", serif;
+    font-weight: 900;
+}
+h2 {
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+    font-size: 36px;
+    text-align: center;
+    font-family: "Roboto Slab", serif;
+    color: rgb(63, 63, 63);
+}
+.slider img {
+    height: 500px;
+    width: 500px;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.slider {
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+.row {
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+    display: flex;
+}
+.cell {
+    width: 50%;
+    margin: 15px;
+    box-sizing: border-box;
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+}
+/* .desc {
+    background-color: rgb(228, 228, 228);
+    border: 3px groove rgb(155, 155, 155);
+    font-size: 50px;
+    text-align: center;
+    font-family: "Roboto Slab", serif;
+    color: rgb(155, 155, 155);
+} */
+ul {
+    font-size: 30px;
+    font-family: "Montserrat Alternates", sans-serif;
+    color: rgb(155, 155, 155);
+    font-weight: 900;
+}
+.posts img {
+    width: 450px;
+    height: 450px;
+}
