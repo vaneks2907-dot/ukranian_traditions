@@ -1,8 +1,8 @@
-# 🇺🇦 Ukrainian Traditions: Past & Present
-
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
+### 📂 Project Structure
+* **index.html** — Main landing page with slider
+* **Images/** — Optimized .webp and .jpg media assets
+* **css/** — Stylesheets
+* **js/** — Slider & interactive scripts
 
 > Multi-page cultural web portal exploring Ukrainian heritage — from traditional clothing and weddings to Christmas Eve rituals.
 
